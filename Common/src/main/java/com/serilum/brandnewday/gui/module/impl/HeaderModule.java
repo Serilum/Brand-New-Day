@@ -5,7 +5,7 @@ import com.serilum.brandnewday.gui.module.NewDayContext;
 import com.serilum.brandnewday.gui.module.NewDayModule;
 import com.serilum.brandnewday.util.Util;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.util.ARGB;
 
 public class HeaderModule implements NewDayModule {
@@ -24,6 +24,6 @@ public class HeaderModule implements NewDayModule {
 		int textureWidth = Util.getHeaderWidth();
 		int textureHeight = Util.getHeaderHeight();
 
-		guiGraphics.blit(RenderPipelines.GUI_TEXTURED, Util.HEADER_TEXTURE, x, y, 0f, 0f, width, height, textureWidth, textureHeight, textureWidth, textureHeight, ARGB.white(context.alpha));
+		guiGraphics.blit(GuiPipeline.TEXTURED, Util.HEADER_TEXTURE, x, y, 0f, 0f, width, height, textureWidth, textureHeight, textureWidth, textureHeight, ARGB.white(context.alpha));
 	}
 }

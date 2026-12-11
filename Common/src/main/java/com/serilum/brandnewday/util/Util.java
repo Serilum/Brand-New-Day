@@ -1,9 +1,10 @@
 package com.serilum.brandnewday.util;
 
 import com.mojang.blaze3d.platform.NativeImage;
-import com.natamus.collective.functions.DataFunctions;
+import com.serilum.collective.functions.DataFunctions;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.renderer.texture.DynamicTexture;
+import net.minecraft.client.renderer.texture.ExternalTextureProvider;
+import net.minecraft.client.renderer.texture.TextureResources;
 import net.minecraft.resources.Identifier;
 
 import java.io.File;
@@ -42,7 +43,7 @@ public class Util {
 		headerWidth = image.getWidth();
 		headerHeight = image.getHeight();
 
-		Minecraft.getInstance().getTextureManager().register(HEADER_TEXTURE, new DynamicTexture(HEADER_TEXTURE::toString, image));
+		Minecraft.getInstance().getTextureManager().registerProvider(HEADER_TEXTURE, new ExternalTextureProvider(TextureResources.from2dImage(HEADER_TEXTURE::toString, image)));
 		headerLoaded = true;
 	}
 

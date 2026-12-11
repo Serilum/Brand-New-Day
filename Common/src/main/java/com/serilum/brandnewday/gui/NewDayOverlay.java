@@ -95,6 +95,10 @@ public final class NewDayOverlay {
 		}
 	}
 
+	public static void render(GuiGraphicsExtractor guiGraphics) {
+		render(guiGraphics, Minecraft.getInstance().getDeltaTracker().getGameTimeDeltaPartialTick(false));
+	}
+
 	public static void render(GuiGraphicsExtractor guiGraphics, float partial) {
 		if (ticksLeft <= 0) {
 			return;

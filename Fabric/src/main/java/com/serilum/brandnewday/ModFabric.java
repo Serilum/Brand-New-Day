@@ -1,7 +1,7 @@
 package com.serilum.brandnewday;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.brandnewday.util.Reference;
 import net.fabricmc.api.ModInitializer;
 

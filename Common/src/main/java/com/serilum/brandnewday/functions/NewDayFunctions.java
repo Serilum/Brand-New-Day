@@ -16,7 +16,7 @@ import net.minecraft.world.level.storage.LevelResource;
 public class NewDayFunctions {
 	public static void runNewDay(long day) {
 		if (ConfigHandler.playSound) {
-			Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_TOAST_CHALLENGE_COMPLETE, 1.0F));
+			Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_TOAST_CHALLENGE_COMPLETE));
 		}
 
 		NewDayOverlay.trigger(day);

@@ -1,7 +1,7 @@
 package com.serilum.brandnewday.util;
 
 import com.serilum.brandnewday.data.Constants;
-import com.natamus.collective.functions.DataFunctions;
+import com.serilum.collective.functions.DataFunctions;
 
 import java.io.IOException;
 import java.nio.file.Files;

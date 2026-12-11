@@ -3,7 +3,7 @@ package com.serilum.brandnewday.cmds;
 import com.mojang.brigadier.CommandDispatcher;
 import com.serilum.brandnewday.functions.NewDayFunctions;
 import com.serilum.brandnewday.util.Reference;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 

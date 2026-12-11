@@ -4,14 +4,12 @@
   "package": "com.serilum.brandnewday.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-  	
   ],
   "client": [
   	"ClientPacketListenerMixin",
   	"HudMixin"
   ],
   "server": [
-
   ],
   "injectors": {
     "defaultRequire": 1

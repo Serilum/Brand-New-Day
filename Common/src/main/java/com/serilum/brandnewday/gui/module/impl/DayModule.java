@@ -1,6 +1,6 @@
 package com.serilum.brandnewday.gui.module.impl;
 
-import com.natamus.collective.functions.ColourFunctions;
+import com.serilum.collective.functions.ColourFunctions;
 import com.serilum.brandnewday.config.ConfigHandler;
 import com.serilum.brandnewday.gui.module.NewDayContext;
 import com.serilum.brandnewday.gui.module.NewDayModule;

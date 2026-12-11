@@ -1,6 +1,6 @@
 package com.serilum.brandnewday.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.brandnewday.util.Reference;
 
 import java.util.Arrays;

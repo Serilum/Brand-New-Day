@@ -3,8 +3,8 @@ package com.serilum.brandnewday;
 import com.serilum.brandnewday.config.ConfigHandler;
 import com.serilum.brandnewday.data.Constants;
 import com.serilum.brandnewday.util.Util;
-import com.natamus.collective.globalcallbacks.MainMenuLoadedCallback;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.globalcallbacks.MainMenuLoadedCallback;
+import com.serilum.collective.services.Services;
 
 public class ModCommon {
 
